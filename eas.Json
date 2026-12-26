@@ -3,9 +3,6 @@
     "preview": {
       "distribution": "internal",
       "android": { "buildType": "apk" }
-      "android": { "package": "C4.extract.myapp" },
-"extra": { "eas": { "projectId": "PASTE-PROJECT-ID-HERE" } }
-
     },
     "production": {}
   }
