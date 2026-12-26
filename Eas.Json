@@ -3,6 +3,9 @@
     "preview": {
       "distribution": "internal",
       "android": { "buildType": "apk" }
+      "android": { "package": "com.dozi.myapp" },
+"extra": { "eas": { "projectId": "PASTE-PROJECT-ID-HERE" } }
+
     },
     "production": {}
   }
