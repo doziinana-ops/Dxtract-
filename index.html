@@ -129,7 +129,11 @@ $('clearResults').addEventListener('click',()=>{emails=[];render();notice('Resul
 function download(name,content,type){const blob=new Blob([content],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 $('txt').addEventListener('click',()=>{if(!emails.length)return notice('There are no results to export.');download('extracted-emails.txt',emails.join('\\n'),'text/plain')});
 $('csv').addEventListener('click',()=>{if(!emails.length)return notice('There are no results to export.');download('extracted-emails.csv','email\\n'+emails.map(e=>'"'+e.replace(/"/g,'""')+'"').join('\\n'),'text/csv')});
-if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
 </script>
+
 </body>
 </html>
