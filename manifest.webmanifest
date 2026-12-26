@@ -1,16 +1,14 @@
 {
-  "name": "Email Extractor Offline",
-  "short_name": "Email Extractor",
+  "name": "Dxtract",
+  "short_name": "Dxtract",
+  "description": "Dxtract is a fast, offline email extraction and export tool.",
   "start_url": "./",
-"scope": "./"
-
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#101827",
-  "description": "Offline email extraction and export tool.",
   "icons": [
-  { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-  { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
-],
-
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
 }
